@@ -18,11 +18,12 @@ Hi, I'm a Machine Learning Scientist, Author, Blogger, and LLM Developer.
 
 ## 🤗 Models
 
-* [**LFM2**](https://www.liquid.ai/liquid-foundation-models): My work at Liquid AI is to post-train our own pre-trained LLMs with a custom architecture. [[Playground]](https://playground.liquid.ai/chat)
+* [**LFM2/LFM2.5**](https://www.liquid.ai/liquid-foundation-models): My work at Liquid AI is to post-train our own pre-trained LLMs with a custom architecture. [[Playground]](https://playground.liquid.ai/chat)
 * [**Abliterated models**](https://huggingface.co/collections/mlabonne/abliteration-66bf9a0f9f88f7346cb9462f): Collection of abliterated models to remove refusals. [[Article]](https://huggingface.co/blog/mlabonne/abliteration)
 * [**Fine-tunes & Merges**](https://huggingface.co/mlabonne/): Popular models like [NeuralDaredevil-8B](https://huggingface.co/mlabonne/NeuralDaredevil-8B-abliterated), [AlphaMonarch-7B](https://huggingface.co/mlabonne/AlphaMonarch-7B), [NeuralBeagle14-7B](https://huggingface.co/mlabonne/NeuralBeagle14-7B), or [NeuralHermes](https://huggingface.co/mlabonne/NeuralHermes-2.5-Mistral-7B) (first successful open-source DPO) and MoEs like [Phixtral](https://huggingface.co/mlabonne/phixtral-2x2_8) (first Phi-based MoE) and [Beyonder-4x7B-v3](https://huggingface.co/mlabonne/Beyonder-4x7B-v3).
 
 ## 📚 Books
 
+* [**The Generative AI Career Masterplan**](https://www.packtpub.com/en-us/product/the-generative-ai-career-masterplan-9781806691449): Collaborative guide with insights about how to grow a career in AI.
 * [**LLM Engineer's Handbook**](https://github.com/PacktPublishing/LLM-Engineers-Handbook): Practical guide about LLM engineering with fine-tuning, RAG, data, evaluation, deployment, and more!
 * [**Hands-on GNNs**](https://github.com/PacktPublishing/Hands-On-Graph-Neural-Networks-Using-Python): Technical book on how to design and implement many types of graph neural networks for various use cases.
